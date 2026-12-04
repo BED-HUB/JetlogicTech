@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jetlogic Tech</title>
+    <link rel="icon" type="images/png" href="images/logo2.jpg">
+    <meta name="description" content="Laptops.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="logo">Jetlogic<span>Tech</span></a>
+            <img src="images/logo2.jpg" alt="site logo" class="logo"/>
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#about">About</a>
+            </nav>
+            <button class="cart-btn" data-cart-open aria-label="Open cart">
+                Cart <span class="badge" data-cart-count> 0</span>
+            </button>
+        </div>
+    </header>
+    <main>
+        <ssection class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">New autumn Collections</p>
+                    <h1>JETLOGIC TECHS</h1>
+                    <h1> QUALITY LAPTOPS</h1>
+                    <p class="lead">ESSENTIAL TECH ACCESSORIES</p>
+                    <div class="hero-actions">
+                        <a href="shop.html" class="btn">SHOP THE COLLECTION</a>
+                        <a href="#featured" class="btn btn-ghost">BEST COLLECTIONS</a>
+                    </div>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                        <img src="images/logo.jpg" alt="Jetlogic Tech logo">
+                    </div>
+                </div>
+            </div>
+        </ssection>
+
+        <section class="perks">
+            <div class="container perks-grid">
+                <div><strong>FREE</strong><span>On orders over $200 and around ACCRA</span>
+                </div>
+                <div><strong>5DAYS RETURNS</strong><span>Incase of Damage or missing parts</span>
+                </div>
+                <div><strong>QUALITY AND AFFORDABLE</strong><span>High speed and good grahics</span></div>
+            </div>
+        </section>
+
+        <section class="section" id="featured">
+            <div class="container">
+                <div class="section-head">
+                    <h2>BEST DEALS</h2>
+                    <a href="shop.html" class="link">View all → </a>
+                </div>
+                <div class="grid" id="featured-grid"></div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Laptops by Categories</h2>
+                </div>
+                <div class="category-grid" id="category-grid"></div>
+            </div>
+        </section>
+
+        <section class="section id=about">
+            <div class="container about">
+                <h2>About Us</h2>
+                <p>JETLOGIC TECH is a tech company that deals anything concerning laptops. 
+                    WE have installed Fresh in box Laptops and home uses.
+                    We believe in giving you the best depending on your budget or specs.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> 🐺Wolfkel. All right reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!--Cart drawer-->
+    <div class="overlay" data-cart-close></div>
+    <aside class="cart" id="cart" aria-hidden="true" aria aria-label="shopping cart">
+        <div class="Cart-head">
+            <h2>Your cart</h2>
+            <button class="icon-btn" data-cart-close aria-label="Close cart">x</button>
+        </div>
+        <ul class="cart-items" id="cart-items"></ul>
+        <div class="cart-foot">
+            <div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+            <button class="btn btn-block" data-checkout>Checkout</button>
+        </div>
+    </aside>    
+
+    <script src="js/products.js"></script>
+    <script src="js/home.js"></script>
+    <script src="js/cart.js"></script>
+    
+</body>
+</html>
